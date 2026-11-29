@@ -1,0 +1,24 @@
+name: oyun_sozcuk_gezgini
+description: "Sözcük Gezgini – Kelime Oyunları merkez uygulamasının oyunu."
+publish_to: none
+version: 1.0.0
+
+environment:
+  sdk: ">=3.6.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  studio_core:
+    git:
+      url: https://github.com/taktemurr-ops/studio-core
+      ref: afb50fc564f65c5590f4f29f035b06479409bff3
+  kelime_motoru:
+    git:
+      url: https://github.com/taktemurr-ops/kelime-motoru
+      ref: 06a8a6d185fb53eb1631bec9494d975a32a8d849
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
